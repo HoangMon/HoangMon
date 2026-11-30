@@ -30,7 +30,6 @@
       <ul>
         <li>💻 <b>Chuyên môn chính:</b> Quản trị hệ thống Windows (Windows 10, 11, Windows Server), xử lý sự cố IT Helpdesk / On-site và tối ưu hóa phần cứng & hệ điều hành.</li>
         <li>⚡ <b>Lập trình & Tự động hóa:</b> Phát triển tiện ích standalone hiệu năng cao bằng <b>C# (.NET 8 WinForms / WPF)</b>, kịch bản tự động <b>PowerShell & Batch</b>, can thiệp sâu qua <b>Win32 APIs / WMI / Registry</b>.</li>
-        <li>🛠️ <b>Dự án tâm huyết:</b> Tác giả của <a href="https://github.com/HoangMon/it_tools_for_support"><b>Ernastie - IT Tools for Support</b></a> — Bộ công cụ All-In-One cứu hộ WinPE, kiểm tra phần cứng và triển khai Sysprep / Master Image.</li>
         <li>🎯 <b>Triết lý:</b> Phần mềm phải gọn nhẹ, portable, phản hồi tức thì và không phụ thuộc vào cài đặt môi trường rườm rà.</li>
       </ul>
     </td>
@@ -39,7 +38,6 @@
       <ul>
         <li>💻 <b>Core Expertise:</b> Windows System Administration (Windows 10, 11, Server), IT Helpdesk / On-site technical support, and hardware/OS performance optimization.</li>
         <li>⚡ <b>Development & Automation:</b> Building high-performance standalone tools in <b>C# (.NET 8 WinForms / WPF)</b>, automation scripts via <b>PowerShell & Batch</b>, low-level integration with <b>Win32 APIs / WMI / Registry</b>.</li>
-        <li>🛠️ <b>Flagship Project:</b> Author of <a href="https://github.com/HoangMon/it_tools_for_support"><b>Ernastie - IT Tools for Support</b></a> — An all-in-one suite for WinPE rescue, hardware testing, and Sysprep / Master Image deployment.</li>
         <li>🎯 <b>Philosophy:</b> Software must be ultra-lightweight, portable, instantly responsive, and free from bloated external dependencies.</li>
       </ul>
     </td>
