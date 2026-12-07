@@ -22,7 +22,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4 align="center">🇻🇳 TIẾNG VIỆT</h4>
+      <h4 align="center">TIẾNG VIỆT</h4>
       <ul>
         <li> <b>Chuyên môn chính:</b> Quản trị hệ thống Windows (Windows 10, 11, Windows Server), xử lý sự cố IT Helpdesk / On-site và tối ưu hóa phần cứng & hệ điều hành.</li>
         <li> <b>Lập trình & Tự động hóa:</b> Phát triển tiện ích standalone hiệu năng cao bằng <b>C# (.NET 8 WinForms / WPF)</b>, kịch bản tự động <b>PowerShell & Batch</b>, can thiệp sâu qua <b>Win32 APIs / WMI / Registry</b>.</li>
@@ -30,7 +30,7 @@
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h4 align="center">🇬🇧 ENGLISH</h4>
+      <h4 align="center">ENGLISH</h4>
       <ul>
         <li> <b>Core Expertise:</b> Windows System Administration (Windows 10, 11, Server), IT Helpdesk / On-site technical support, and hardware/OS performance optimization.</li>
         <li> <b>Development & Automation:</b> Building high-performance standalone tools in <b>C# (.NET 8 WinForms / WPF)</b>, automation scripts via <b>PowerShell & Batch</b>, low-level integration with <b>Win32 APIs / WMI / Registry</b>.</li>
