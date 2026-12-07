@@ -2,7 +2,7 @@
 
   <!-- Dynamic Typing SVG Banner (Bilingual EN & VI) -->
   <a href="https://github.com/HoangMon">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&width=680&lines=Hi+there%2C+I'm+HoangMon+%F0%9F%91%8B;IT+Support+Specialist+%26+System+Administrator;Chuy%C3%AAn+vi%C3%AAn+IT+%26+Qu%E1%BA%A3n+tr%E1%BB%8B+H%E1%BB%87+th%E1%BB%91ng;C%23+%2F+.NET+8+%26+Windows+Automation+Developer;Creator+of+Ernastie+IT+Tools+%F0%9F%9B%A0%EF%B8%8F" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&width=680&lines=Hi+there%2C+I'm+HoangMon+%F0%9F%91%8B;" alt="Typing SVG" />
   </a>
 
 
