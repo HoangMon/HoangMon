@@ -76,10 +76,3 @@
 </div>
 
 <br />
-
-<div align="center">
-  <sub><i>"Building robust tools, solving real problems, one line of code at a time." ⚡</i></sub><br />
-  <sub><i>"Xây dựng công cụ bền vững, giải quyết vấn đề thực tế qua từng dòng mã."</i></sub>
-  <br /><br />
-  <sub>Crafted with precision by <b>HoangMon (Ernas)</b></sub>
-</div>
