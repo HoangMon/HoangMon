@@ -16,32 +16,6 @@
 </div>
 
 ---
-
-### 🚀 Về bản thân | About Me
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4 align="center">TIẾNG VIỆT</h4>
-      <ul>
-        <li> <b>Chuyên môn chính:</b> Quản trị hệ thống Windows (Windows 10, 11, Windows Server), xử lý sự cố IT Helpdesk / On-site và tối ưu hóa phần cứng & hệ điều hành.</li>
-        <li> <b>Lập trình & Tự động hóa:</b> Phát triển tiện ích standalone hiệu năng cao bằng <b>C# (.NET 8 WinForms / WPF)</b>, kịch bản tự động <b>PowerShell & Batch</b>, can thiệp sâu qua <b>Win32 APIs / WMI / Registry</b>.</li>
-        <li> <b>Triết lý:</b> Phần mềm phải gọn nhẹ, portable, phản hồi tức thì và không phụ thuộc vào cài đặt môi trường rườm rà.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h4 align="center">ENGLISH</h4>
-      <ul>
-        <li> <b>Core Expertise:</b> Windows System Administration (Windows 10, 11, Server), IT Helpdesk / On-site technical support, and hardware/OS performance optimization.</li>
-        <li> <b>Development & Automation:</b> Building high-performance standalone tools in <b>C# (.NET 8 WinForms / WPF)</b>, automation scripts via <b>PowerShell & Batch</b>, low-level integration with <b>Win32 APIs / WMI / Registry</b>.</li>
-        <li> <b>Philosophy:</b> Software must be ultra-lightweight, portable, instantly responsive, and free from bloated external dependencies.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
----
-
 ### 🛠️ Kỹ năng & Công nghệ | Tech Stack & Capabilities
 
 #### 💻 Ngôn ngữ lập trình & Kịch bản | Languages & Scripting
