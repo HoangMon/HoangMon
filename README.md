@@ -16,6 +16,8 @@
 </div>
 
 ---
+<div align="center">
+
 ### 🛠️ Kỹ năng & Công nghệ | Tech Stack & Capabilities
 
 #### 💻 Ngôn ngữ lập trình & Kịch bản | Languages & Scripting
