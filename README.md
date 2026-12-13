@@ -45,9 +45,7 @@
     <img src="https://img.shields.io/badge/GitHub-HoangMon-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://github.com/HoangMon/it_tools_for_support/releases">
-    <img src="https://img.shields.io/badge/Download_Tools-Ernastie-10B981?style=for-the-badge&logo=windows&logoColor=white" alt="Download" />
-  </a>
+
 
 </div>
 
