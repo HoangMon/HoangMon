@@ -20,7 +20,7 @@
 
 ### 🛠️ Kỹ năng & Công nghệ | Tech Stack & Capabilities
 
-#### 💻 Ngôn ngữ lập trình & Kịch bản | Languages & Scripting
+#### 💻 Ngôn ngữ lập trình | Languages & Scripting
 <p>
   <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" />
   <img src="https://img.shields.io/badge/.NET_8-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET 8" />
